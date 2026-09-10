@@ -1,0 +1,9 @@
+text_id,author,full_post_text,dominant_topic,interaction_type,target_id
+c001,demo_001,Logan Square has a quiet cafe with friendly staff.,20,self_post,
+c002,demo_002,The Logan Square bakery is good but crowded on Saturday.,20,reply_to_post,c001
+c003,demo_003,Lakefront bus connections are difficult after the evening event.,21,self_post,
+c004,demo_004,I love the clean lakefront paths for an easy walk.,22,reply_to_post,c003
+c005,demo_005,Hyde Park has a great community garden and helpful neighbors.,22,self_post,
+c006,demo_001,Hyde Park traffic was busy but the train connection was easy.,21,reply_to_post,c005
+c007,demo_002,The Hyde Park lunch counter has a new menu.,20,self_post,
+c008,demo_003,Logan Square park is nice but loud during concerts.,22,reply_to_post,c007

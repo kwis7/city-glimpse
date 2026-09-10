@@ -1,0 +1,42 @@
+{
+  "city": "Iowa City",
+  "topicNames": {
+    "0": "Local politics & voting",
+    "3": "Events & meetups",
+    "4": "Social issues & rights",
+    "7": "Food & recommendations",
+    "8": "Traffic",
+    "9": "Newcomers & moving"
+  },
+  "targets": {
+    "Downtown": [
+      "downtown"
+    ],
+    "Prairie Lights": [
+      "prairie lights"
+    ],
+    "North Liberty": [
+      "north liberty"
+    ],
+    "Deadwood": [
+      "deadwood"
+    ]
+  },
+  "presets": [
+    {
+      "label": "A quiet afternoon",
+      "keyword": "downtown",
+      "topicId": 7
+    },
+    {
+      "label": "Moving here",
+      "keyword": "",
+      "topicId": 9
+    },
+    {
+      "label": "Weekend plans",
+      "keyword": "",
+      "topicId": 3
+    }
+  ]
+}

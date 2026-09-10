@@ -1,0 +1,36 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# Local notebook/runtime outputs
+.ipynb_checkpoints/
+temp/
+outputs/
+02_code/notebooks/*.html
+*.nbconvert.html
+
+# Do not upload source decks or raw private working files by default.
+*.ppt
+*.pptx
+source-original/
+
+# Keep anonymized sample data, but exclude full/raw exports.
+Dataset/
+03_sample_data/raw/
+03_sample_data/full/
+03_sample_data/private/
+
+# Secrets and local builds are never release inputs.
+.env
+.env.*
+*.pem
+*.key
+dist/
+build/
+*.egg-info/
+.release/

@@ -1,0 +1,71 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  width="1200"
+  height="680"
+  viewBox="0 0 1200 680"
+  role="img"
+  aria-labelledby="title desc"
+>
+  <title id="title">City Glimpse exploration flow</title>
+  <desc id="desc">
+    An original interface illustration showing Downtown connected to food and
+    recommendations, then a synthetic conversation and its match evidence.
+  </desc>
+  <rect width="1200" height="680" fill="#f6f7f0" />
+  <g fill="#173f3b" font-family="Arial,sans-serif">
+    <text x="64" y="60" font-size="22" font-weight="700">City Glimpse</text>
+    <text x="900" y="60" font-size="14">EXPLORE · GUIDE · ABOUT</text>
+    <path d="M64 90H1136" stroke="#d4dfd5" />
+    <text x="64" y="160" font-size="12" letter-spacing="3">
+      LOCAL CONVERSATION, MADE NAVIGABLE
+    </text>
+    <text x="64" y="233" font-family="Georgia,serif" font-size="58">
+      Get a feel for a place.
+    </text>
+    <text x="64" y="276" font-size="18" fill="#617570">
+      Follow a place. Find a topic. Read the evidence.
+    </text>
+    <rect x="64" y="332" width="250" height="94" rx="10" fill="#12665b" />
+    <text x="85" y="360" font-size="11" fill="#d9edb7">01 / PLACE</text>
+    <text
+      x="85"
+      y="397"
+      font-family="Georgia,serif"
+      font-size="31"
+      fill="white"
+    >
+      Downtown
+    </text>
+    <path d="M314 380H350" stroke="#789980" stroke-dasharray="4 4" />
+    <rect x="350" y="332" width="280" height="94" rx="10" fill="#d9edb7" />
+    <text x="371" y="360" font-size="11">02 / TOPIC</text>
+    <text x="371" y="389" font-size="17">Food &amp; recommendations</text>
+    <text x="371" y="412" font-size="12">3 synthetic conversations</text>
+    <path d="M630 380H666" stroke="#789980" stroke-dasharray="4 4" />
+    <rect
+      x="666"
+      y="332"
+      width="470"
+      height="208"
+      rx="10"
+      fill="white"
+      stroke="#d4dfd5"
+    />
+    <text x="689" y="360" font-size="11">03 / CONVERSATION</text>
+    <text x="689" y="400" font-family="Georgia,serif" font-size="23">
+      “Downtown coffee shops are quiet
+    </text>
+    <text x="689" y="434" font-family="Georgia,serif" font-size="23">
+      and friendly places for reading”
+    </text>
+    <path d="M666 465H1136" stroke="#d4dfd5" />
+    <text x="689" y="498" font-size="12">WHY THIS RESULT?</text>
+    <text x="689" y="522" font-size="12" fill="#617570">
+      Matched text + place annotation · lexical score 1.00
+    </text>
+    <text x="64" y="607" font-size="13" fill="#617570">
+      Original interface illustration · fictional sample data · open the
+      interactive explorer to try it.
+    </text>
+  </g>
+</svg>

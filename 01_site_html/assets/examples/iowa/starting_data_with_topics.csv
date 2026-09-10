@@ -1,0 +1,13 @@
+text_id,author,full_post_text,dominant_topic,topic_contribution,timestamp,interaction_type,target_id
+s001,user_001,Downtown coffee shops are quiet and friendly places for reading,7,0.84,2025-10-01T12:00:00+00:00,self_post,
+s002,user_002,Prairie Lights is my favorite bookstore cafe near downtown,7,0.79,2025-10-01T12:10:00+00:00,reply_to_post,s001
+s003,user_003,Walmart traffic was crowded and difficult during the weekend,8,0.71,2025-10-01T12:20:00+00:00,reply_to_post,s001
+s004,user_004,The farmers market is a great weekend event for newcomers,3,0.76,2025-10-02T09:00:00+00:00,self_post,
+s005,user_005,North Liberty housing advice was helpful for a newcomer,9,0.68,2025-10-02T09:20:00+00:00,reply_to_post,s004
+s006,user_006,City Hall voting meetings made local politics easier to follow,0,0.73,2025-10-03T18:00:00+00:00,self_post,
+s007,user_007,Coralville surveillance debates raised social rights concerns,4,0.66,2025-10-03T18:30:00+00:00,reply_to_post,s006
+s008,user_008,Deadwood had a great show and a friendly crowd,3,0.82,2025-10-04T21:00:00+00:00,self_post,
+s009,user_009,Hy-Vee grocery pickup was easy and helpful,7,0.75,2025-10-05T11:00:00+00:00,self_post,
+s010,user_010,New Pi has good produce and a calm co-op atmosphere,7,0.78,2025-10-05T11:15:00+00:00,reply_to_post,s009
+s011,user_011,Gabes concerts can be loud but fun for local events,3,0.69,2025-10-05T22:00:00+00:00,self_post,
+s012,user_002,Downtown recommendations helped me plan a quiet afternoon,7,0.81,2025-10-06T13:00:00+00:00,reply_to_comment,s002

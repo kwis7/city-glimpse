@@ -1,0 +1,34 @@
+{
+  "dataset": "deterministic synthetic; no external data",
+  "rows": 10000,
+  "repeats": 5,
+  "python": "3.14.6",
+  "python_implementation": "CPython",
+  "pandas": "3.0.5",
+  "os": "Darwin",
+  "os_release": "25.3.0",
+  "machine": "arm64",
+  "processor": "arm",
+  "distribution_version": "0.2.0",
+  "interface_sha256": "9fd5c025701d01ae25c731377d497fbb86adb50910f68b01380c64e08733b877",
+  "query": {
+    "topic_id": 7,
+    "keyword": "cafe",
+    "rank_by": "sentiment",
+    "limit": 10
+  },
+  "load_seconds_median": 0.025737083982676268,
+  "search_seconds_median": 0.002305832924321294,
+  "result_ids": [
+    "r000000007",
+    "r000000029",
+    "r000000051",
+    "r000000073",
+    "r000000095",
+    "r000000117",
+    "r000000139",
+    "r000000161",
+    "r000000183",
+    "r000000205"
+  ]
+}

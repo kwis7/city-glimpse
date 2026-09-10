@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=77.0.3"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "city-glimpse"
+version = "0.2.0"
+description = "Explore local conversations by place and topic with transparent evidence."
+readme = "README.md"
+requires-python = ">=3.10"
+license = "Apache-2.0"
+license-files = ["LICENSE"]
+authors = [{name = "@kwis7"}, {name = "@leesflores"}]
+dependencies = ["pandas>=2.0,<4"]
+keywords = ["civic-tech", "reproducible-research", "social-network-analysis", "data-exploration"]
+
+[project.optional-dependencies]
+dev = ["build>=1.2,<2"]
+
+[project.urls]
+Repository = "https://github.com/kwis7/city-glimpse"
+Issues = "https://github.com/kwis7/city-glimpse/issues"
+
+[tool.setuptools.packages.find]
+where = ["02_code"]
+include = ["city_glimpse*"]
+
+[tool.setuptools]
+package-dir = {"" = "02_code"}

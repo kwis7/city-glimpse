@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta
+      name="description"
+      content="Explore local conversations by place and topic, with transparent evidence behind every result."
+    />
+    <title>User guide · City Glimpse</title>
+    <link rel="stylesheet" href="assets/styles.css" />
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header>
+      <a class="brand" href="index.html"
+        ><span class="brandmark">c<span>g</span></span> City Glimpse</a
+      >
+      <nav aria-label="Main">
+        <a href="interface.html">Explore</a><a href="user-guide.html">Guide</a
+        ><a href="about.html">About</a>
+      </nav>
+    </header>
+    <main id="main">
+      <section class="reading">
+        <p class="eyebrow">A PRACTICAL FIELD GUIDE</p>
+        <h1>Follow the evidence.</h1>
+        <p class="lede">
+          Start with a sample. Choose a place, narrow the topic, then open “Why
+          this result?” on any conversation.
+        </p>
+        <h2>Explore in three steps</h2>
+        <ol>
+          <li>
+            Choose Iowa City or Chicago. Both use fictional records with
+            supplied topics and places.
+          </li>
+          <li>
+            Select a place or type a keyword. Topic buttons show the matching
+            distribution. Counts are rows before display deduplication.
+          </li>
+          <li>
+            Read a result and its evidence. If a topic has no keyword matches,
+            the explorer explicitly reports that it expanded to all topics.
+          </li>
+        </ol>
+        <h2>What the ranking means</h2>
+        <p>
+          Lexical positivity counts distinct lowercase ASCII word matches. Score
+          = (positive words − negative words) / (positive words + negative
+          words), or zero with no matches. Repetition does not increase the
+          score. Negation, sarcasm and context are not understood: “not good”
+          still matches “good”. An imported score replaces this calculation and
+          is labeled as supplied.
+        </p>
+        <p>
+          Author participation counts that author's posts/comments in the
+          selected topic across the full dataset, or all rows when no topic is
+          selected. Fallback still uses participation in the originally selected
+          topic. It is not influence, expertise or recommendation quality. Ties
+          are broken by the other score, then text ID. Identical conversation
+          text is displayed once after ranking.
+        </p>
+        <h2>Bring your data</h2>
+        <p>
+          Open “Use your own data” below the explorer. The conversations CSV is
+          required; location annotations and a city configuration are optional.
+          Each file must be 5 MB or smaller. Failed validation preserves the
+          active dataset.
+        </p>
+        <div class="table-scroll">
+          <table>
+            <thead>
+              <tr>
+                <th>Column</th>
+                <th>Contract</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>text_id</td>
+                <td>Required, nonempty and unique within each table.</td>
+              </tr>
+              <tr>
+                <td>author, full_post_text</td>
+                <td>
+                  Required nonempty fields. Deleted-author rows are excluded.
+                </td>
+              </tr>
+              <tr>
+                <td>dominant_topic</td>
+                <td>Required nonnegative integer. Topic 0 is valid.</td>
+              </tr>
+              <tr>
+                <td>sentiment_score</td>
+                <td>
+                  Optional finite number from −1 to 1. Blank values are computed
+                  locally.
+                </td>
+              </tr>
+              <tr>
+                <td>location / locations</td>
+                <td>
+                  Optional on conversations. Locations CSV requires text_id and
+                  one of these columns. A nonempty annotation overrides an
+                  existing location; a blank annotation preserves it.
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p>
+          Quote CSV fields containing commas or line breaks. Missing headers,
+          duplicate IDs, invalid values and malformed rows are rejected.
+          Unmatched location annotations do not create conversations.
+        </p>
+        <h2>Make the labels yours</h2>
+        <p>
+          Optional JSON accepts <code>city</code> (text),
+          <code>topicNames</code> (topic-ID to label),
+          <code>targets</code> (place name to keyword array), and
+          <code>presets</code> (label, keyword, topicId). Unknown topics use
+          “Topic N”. Download complete examples from the import panel.
+        </p>
+        <h2>Keep the scopes separate</h2>
+        <p>
+          The top metrics and place summary describe the full dataset.
+          Topic-link counts describe the current keyword. Conversation cards
+          show the filtered, ranked and deduplicated results up to your display
+          limit. Location counts refer to distinct supplied place names, not
+          geographic coverage.
+        </p>
+        <a class="button" href="interface.html#import"
+          >Open import & examples ↗</a
+        >
+      </section>
+    </main>
+    <footer>
+      <a class="brand" href="index.html">City Glimpse</a
+      ><span>A small window into local conversation.</span
+      ><a href="about.html">Research & boundaries ↗</a>
+    </footer>
+  </body>
+</html>

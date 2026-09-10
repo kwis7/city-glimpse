@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta
+      name="description"
+      content="Explore local conversations by place and topic, with transparent evidence behind every result."
+    />
+    <title>Explore · City Glimpse</title>
+    <link rel="stylesheet" href="assets/styles.css" />
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header>
+      <a class="brand" href="index.html"
+        ><span class="brandmark">c<span>g</span></span> City Glimpse</a
+      >
+      <nav aria-label="Main">
+        <a href="interface.html">Explore</a><a href="user-guide.html">Guide</a
+        ><a href="about.html">About</a>
+      </nav>
+    </header>
+    <main id="main">
+      <section class="explore-heading">
+        <div>
+          <p class="eyebrow">FOLLOW A LOCAL THREAD</p>
+          <h1>
+            Explore <span id="cityName">Iowa City</span
+            ><span class="accent">.</span>
+          </h1>
+          <p>Places → topics → conversations. Every result has a reason.</p>
+        </div>
+        <label class="city-control"
+          >Sample city<select id="city">
+            <option value="custom" disabled hidden>Your local data</option>
+            <option value="iowa">Iowa City · synthetic</option>
+            <option value="chicago">Chicago · synthetic</option>
+          </select></label
+        >
+      </section>
+      <div class="dataset-bar">
+        <span id="datasetLabel" class="pill">SYNTHETIC SAMPLE</span>
+        <div id="metrics"></div>
+        <span class="fine">Full dataset · before search filters</span>
+      </div>
+      <div class="explorer">
+        <aside class="explore-side">
+          <details id="linkedExplorer" open>
+            <summary class="linked-summary">
+              Explore places &amp; topics
+            </summary>
+            <div class="section-label">
+              01
+              <h2>Choose a place</h2>
+            </div>
+            <p class="fine">Place annotations in the full dataset.</p>
+            <div id="places" class="place-list"></div>
+            <div class="section-label">
+              <span>02</span>
+              <h2>Follow a topic</h2>
+            </div>
+            <p class="fine">Counts reflect the current place or keyword.</p>
+            <div id="topicLinks" class="topic-list"></div>
+          </details>
+        </aside>
+        <section class="results-panel" aria-label="Conversation search">
+          <form id="searchForm">
+            <div id="presets" class="chips"></div>
+            <label for="keyword">Search text or place</label>
+            <div class="search-line">
+              <input
+                id="keyword"
+                type="search"
+                placeholder="Try downtown, housing, or a café"
+                autocomplete="off"
+              /><button id="searchButton" type="submit">Search →</button>
+            </div>
+            <div class="filters">
+              <label>Topic<select id="topic"></select></label
+              ><label
+                >Order by<select id="rankBy">
+                  <option value="sentiment">Lexical positivity</option>
+                  <option value="activity">Author participation</option>
+                </select></label
+              ><label
+                >Show<select id="limit">
+                  <option>10</option>
+                  <option>25</option>
+                  <option>50</option>
+                </select></label
+              ><button id="resetButton" type="button" class="secondary">
+                Clear filters
+              </button>
+            </div>
+          </form>
+          <div class="result-heading">
+            <div class="section-label">
+              03
+              <h2>Read the conversation</h2>
+            </div>
+            <p id="status" role="status" aria-live="polite"></p>
+          </div>
+          <div id="results"></div>
+        </section>
+      </div>
+      <details class="advanced" id="import">
+        <summary>
+          Use your own data <span>CSV import & city configuration</span>
+        </summary>
+        <div class="advanced-body">
+          <h2>A new city starts with your annotations.</h2>
+          <p>
+            Files are read in this browser; this application does not upload
+            them. Use only data you are authorized to process. Maximum 5 MB per
+            file. <a href="user-guide.html">Read the data contract →</a>
+          </p>
+          <div class="three">
+            <label
+              >Conversations CSV (required)<input
+                type="file"
+                id="topicFile"
+                accept=".csv,text/csv" /></label
+            ><label
+              >Locations CSV (optional)<input
+                type="file"
+                id="locationFile"
+                accept=".csv,text/csv" /></label
+            ><label
+              >City config JSON (optional)<input
+                type="file"
+                id="configFile"
+                accept=".json,application/json"
+            /></label>
+          </div>
+          <button id="loadFiles" type="button">Validate & load files</button>
+          <p id="importStatus" role="status" aria-live="polite"></p>
+          <p class="fine">
+            Without a config, imported data uses neutral “Topic N” labels and no
+            preset targets.
+          </p>
+          <div id="downloads" class="downloads"></div>
+        </div>
+      </details>
+      <details class="advanced">
+        <summary>Places at a glance <span>Full dataset summary</span></summary>
+        <div class="advanced-body">
+          <p>
+            Mentions count matching rows across the full dataset. A frequent
+            author is not necessarily an expert. Search filters do not change
+            this table.
+          </p>
+          <div class="table-scroll">
+            <table>
+              <thead>
+                <tr>
+                  <th>Configured place</th>
+                  <th>Mentions</th>
+                  <th>Most frequent topic</th>
+                  <th>Mean sentiment signal</th>
+                  <th>Most frequent author</th>
+                </tr>
+              </thead>
+              <tbody id="targetSummary"></tbody>
+            </table>
+          </div>
+        </div>
+      </details>
+    </main>
+    <footer>
+      <a class="brand" href="index.html">City Glimpse</a
+      ><span>A small window into local conversation.</span
+      ><a href="about.html">Research & boundaries ↗</a>
+    </footer>
+    <script src="assets/cities.js"></script>
+    <script src="assets/interface.js"></script>
+    <script src="assets/explorer.js"></script>
+  </body>
+</html>

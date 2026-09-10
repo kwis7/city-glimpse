@@ -1,0 +1,36 @@
+{
+  "city": "Chicago",
+  "topicNames": {
+    "20": "Neighborhood food",
+    "21": "Getting around",
+    "22": "Parks & community"
+  },
+  "targets": {
+    "Logan Square": [
+      "logan square"
+    ],
+    "Lakefront": [
+      "lakefront"
+    ],
+    "Hyde Park": [
+      "hyde park"
+    ]
+  },
+  "presets": [
+    {
+      "label": "Neighborhood caf\u00e9s",
+      "keyword": "logan square",
+      "topicId": 20
+    },
+    {
+      "label": "The daily commute",
+      "keyword": "",
+      "topicId": 21
+    },
+    {
+      "label": "Time outside",
+      "keyword": "",
+      "topicId": 22
+    }
+  ]
+}

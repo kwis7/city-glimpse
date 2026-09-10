@@ -1,0 +1,273 @@
+{
+  "schema": "city-glimpse-release-manifest/v1",
+  "history_included": false,
+  "publication_authorized": false,
+  "scope": "Explicit current-file allowlist; no legacy screenshots, notebooks, raw corpus, or Git history",
+  "files": [
+    {
+      "path": ".github/workflows/ci.yml",
+      "bytes": 1096,
+      "sha256": "f2599c7f3528124e7e4905f4450e112a112fdd26054e77360968e5856285687b"
+    },
+    {
+      "path": ".github/workflows/pages.yml",
+      "bytes": 1448,
+      "sha256": "2a909b7b389e3f86c39e0a4619a02380faa3ec684604e364c2f3e908d9bc0ee1"
+    },
+    {
+      "path": ".gitignore",
+      "bytes": 548,
+      "sha256": "b6b96d8c5616a2dfe4c969ba98284290fe7361d2f78c2ae7f99dbb95ec5944bf"
+    },
+    {
+      "path": "00_UPLOAD_GUIDE.md",
+      "bytes": 2822,
+      "sha256": "d417549a0bc0be7d7b69d5ed24d35d53b788bffa009938eda90cb2360c058cc4"
+    },
+    {
+      "path": "01_site_html/about.html",
+      "bytes": 3249,
+      "sha256": "15b2da68c8ba7e19498f440a6ea79f3476c202601b7c1c579de9810c65c742ad"
+    },
+    {
+      "path": "01_site_html/assets/app.js",
+      "bytes": 1363,
+      "sha256": "187e38f5dc7eba46ade488ece7e47999554c42056a1e78c340736632a9019d82"
+    },
+    {
+      "path": "01_site_html/assets/cities.js",
+      "bytes": 9252,
+      "sha256": "c647a50f70f055d2266a01db1ba64561bad678e4d22c6b2126c259dffef16118"
+    },
+    {
+      "path": "01_site_html/assets/examples/chicago/city-config.json",
+      "bytes": 595,
+      "sha256": "a8e5ab4ffba5fa5cfd6875d1e7c9b724b45b7ef5a91c9a6a690a67d1abb256b9"
+    },
+    {
+      "path": "01_site_html/assets/examples/chicago/location_annotations.csv",
+      "bytes": 147,
+      "sha256": "02af163e794c02761de1205beeb049f177c2b0cf46ad391f1c0a3c9a36ca382f"
+    },
+    {
+      "path": "01_site_html/assets/examples/chicago/starting_data_with_topics.csv",
+      "bytes": 772,
+      "sha256": "286b9057bf202c1bf9243e3e6315ca82b5b02b18828c15254ac6bd498d96e809"
+    },
+    {
+      "path": "01_site_html/assets/examples/iowa/city-config.json",
+      "bytes": 727,
+      "sha256": "592192d2e01dbf007f0ee4b743d14d00e6418a8072b01b39c876b255db27f67a"
+    },
+    {
+      "path": "01_site_html/assets/examples/iowa/location_annotations.csv",
+      "bytes": 260,
+      "sha256": "e7768a76f0ed50968a0f80110fc6fdce5a123d8b67f804a437ee2e85c263520f"
+    },
+    {
+      "path": "01_site_html/assets/examples/iowa/starting_data_with_topics.csv",
+      "bytes": 1523,
+      "sha256": "e35f143696141efa985a8461751bce68dfa58c7fbfa1ee64bb6a8e5bb207c224"
+    },
+    {
+      "path": "01_site_html/assets/explorer.js",
+      "bytes": 15225,
+      "sha256": "5dac3fb3cd8495eb7e745eb4c6f3cf4515778566995e9a76d51babedd4dd5f63"
+    },
+    {
+      "path": "01_site_html/assets/interface.js",
+      "bytes": 12210,
+      "sha256": "2ee148a96c0465891637941146124f2e3dba5eaafaa72bdd86bb3789a1873dfe"
+    },
+    {
+      "path": "01_site_html/assets/preview.svg",
+      "bytes": 2633,
+      "sha256": "6c9a6f03cf62d9669510aaca2fa0259ee7ab0e3b6b6fa64a37b4c2792a29511b"
+    },
+    {
+      "path": "01_site_html/assets/sample-data.js",
+      "bytes": 4725,
+      "sha256": "06fa36f5dac1077493b455f72c3534229d042d89a4bcd38e1cdbf893b4c76f94"
+    },
+    {
+      "path": "01_site_html/assets/styles.css",
+      "bytes": 15326,
+      "sha256": "09ab5e041f0679d9a348539d1982afa1f866f5aaf2964a86b2ee2b4beec80adc"
+    },
+    {
+      "path": "01_site_html/index.html",
+      "bytes": 4188,
+      "sha256": "5136b7c0465361547e42639f5b5ff0b981b9acfe06a02cfc9f189056204ac0e8"
+    },
+    {
+      "path": "01_site_html/interface.html",
+      "bytes": 6727,
+      "sha256": "5a70e2fef10eac111162a9919f9a300f3cfa57bb9796d3e7d61fa1ef8e932ac8"
+    },
+    {
+      "path": "01_site_html/user-guide.html",
+      "bytes": 5725,
+      "sha256": "af1e6145240d78be697aa1c5af93f09205dc11ff152aece349f99bf4061f44ea"
+    },
+    {
+      "path": "02_code/city_glimpse/__init__.py",
+      "bytes": 536,
+      "sha256": "6bd271879c9a4f8fdb0fcdc442add80718b5446b4a181583eb6e1c4c50a11728"
+    },
+    {
+      "path": "02_code/city_glimpse/interface.py",
+      "bytes": 12765,
+      "sha256": "9fd5c025701d01ae25c731377d497fbb86adb50910f68b01380c64e08733b877"
+    },
+    {
+      "path": "02_code/city_glimpse/topic_labeling.py",
+      "bytes": 6873,
+      "sha256": "a0172315f69ac44c7d3fce00862deb87bdfe2f9bc97c4d6f656de1440e218cb7"
+    },
+    {
+      "path": "02_code/examples/basic_usage.py",
+      "bytes": 1302,
+      "sha256": "13a0c3a2b65757859fa7a489e2e6295f13ef7e08a97f00a5c6ce2fa7ff569770"
+    },
+    {
+      "path": "02_code/examples/benchmark_synthetic.py",
+      "bytes": 2972,
+      "sha256": "aa8d29c47791e78cf6428ac592f1078d792fe22a584d37d7c6db0c980b00cc87"
+    },
+    {
+      "path": "02_code/fixtures/interface_golden.json",
+      "bytes": 2162,
+      "sha256": "f7c31d8b6069462fae9da09eeb2519529667e28cb75d34bd8a3da95038528ca7"
+    },
+    {
+      "path": "02_code/tests/test_contract.py",
+      "bytes": 4233,
+      "sha256": "2fcd060da6fe0bb0de32a952afeb78161384221548ca9990a2232dc1f19c1d6b"
+    },
+    {
+      "path": "02_code/tests/test_interface.py",
+      "bytes": 8004,
+      "sha256": "31d760959b3318275f3dfed26bf44234375f23c8cfa285efe02a039b7b009a81"
+    },
+    {
+      "path": "02_code/tests/test_site_interface.py",
+      "bytes": 5857,
+      "sha256": "5d672d6b6f7d130cde66f3e0d39f777b0f3308666c92b6c0f1c99410e347848e"
+    },
+    {
+      "path": "02_code/tests/test_topic_labeling.py",
+      "bytes": 3688,
+      "sha256": "aaafe4c2eeded1e19e3c49f82a37a63835d8388419665e94c358f02f265be3de"
+    },
+    {
+      "path": "03_sample_data/chicago/city-config.json",
+      "bytes": 595,
+      "sha256": "a8e5ab4ffba5fa5cfd6875d1e7c9b724b45b7ef5a91c9a6a690a67d1abb256b9"
+    },
+    {
+      "path": "03_sample_data/chicago/location_annotations.csv",
+      "bytes": 147,
+      "sha256": "02af163e794c02761de1205beeb049f177c2b0cf46ad391f1c0a3c9a36ca382f"
+    },
+    {
+      "path": "03_sample_data/chicago/starting_data_with_topics.csv",
+      "bytes": 772,
+      "sha256": "286b9057bf202c1bf9243e3e6315ca82b5b02b18828c15254ac6bd498d96e809"
+    },
+    {
+      "path": "03_sample_data/sample/city-config.json",
+      "bytes": 727,
+      "sha256": "592192d2e01dbf007f0ee4b743d14d00e6418a8072b01b39c876b255db27f67a"
+    },
+    {
+      "path": "03_sample_data/sample/location_annotations.csv",
+      "bytes": 260,
+      "sha256": "e7768a76f0ed50968a0f80110fc6fdce5a123d8b67f804a437ee2e85c263520f"
+    },
+    {
+      "path": "03_sample_data/sample/starting_data_with_topics.csv",
+      "bytes": 1523,
+      "sha256": "e35f143696141efa985a8461751bce68dfa58c7fbfa1ee64bb6a8e5bb207c224"
+    },
+    {
+      "path": "04_docs/architecture.md",
+      "bytes": 3112,
+      "sha256": "f6b54c7d00aadba80ee9666f83a7071f28b5c24ec80fcfe43c83b9368e8fa453"
+    },
+    {
+      "path": "04_docs/benchmark-results.json",
+      "bytes": 790,
+      "sha256": "a93e3dbb57ad18a39eeedeb6f92c57ced7ccdde4e0e0c14fa1b53636d0172e6b"
+    },
+    {
+      "path": "04_docs/iowacity_case_study.md",
+      "bytes": 6064,
+      "sha256": "6e699bb1ee53c6f7c3039a75be0d55500c8ddc8ea6131d199184c723e1e26e1e"
+    },
+    {
+      "path": "04_docs/pre_upload_notes.md",
+      "bytes": 628,
+      "sha256": "3602e2817849652b647dbb7e47bdf062a234c244a4d574f7e92b8d48ccf71431"
+    },
+    {
+      "path": "04_docs/release_readiness.md",
+      "bytes": 4076,
+      "sha256": "7d51ad54b7cc189941ac4cd3972013a7815c2f01efba2099c9e95376b9ca1200"
+    },
+    {
+      "path": "04_docs/user_manual.md",
+      "bytes": 4849,
+      "sha256": "1f0f82fe8284da6f082453d3df13229e507be6c1d615d0b37f4b681d4403e2b7"
+    },
+    {
+      "path": "CONTRIBUTING.md",
+      "bytes": 1149,
+      "sha256": "305b47d7060ec1f9bf1d74472502dfd9f396398e76a25f16057033de89730184"
+    },
+    {
+      "path": "DATA_CARD.md",
+      "bytes": 1878,
+      "sha256": "cfb4299d21998c5e2f0405ccba147ca85f425fbe6ec1785749ab501685830834"
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 11358,
+      "sha256": "c95bae1d1ce0235ecccd3560b772ec1efb97f348a79f0fbe0a634f0c2ccefe2c"
+    },
+    {
+      "path": "METHODS.md",
+      "bytes": 2416,
+      "sha256": "4ce58ff28723d13f73bc844a244bb2424a4243b8a0d581ab1a7ec29e5f7698f5"
+    },
+    {
+      "path": "README.md",
+      "bytes": 4354,
+      "sha256": "4a8497ff4ce56143f3c53250a02e224e5dceca3cbfe723c3a0216ecc675f87ae"
+    },
+    {
+      "path": "pyproject.toml",
+      "bytes": 828,
+      "sha256": "f6bd9d1ba28a716d133728edb34388667f772ef46d1114f9948675f483e43803"
+    },
+    {
+      "path": "requirements.txt",
+      "bytes": 91,
+      "sha256": "98b44b7525e6e62a9c27605a18115d70985fb9ff28bc431c77f85fb82fe78d8c"
+    },
+    {
+      "path": "scripts/check_site.py",
+      "bytes": 2005,
+      "sha256": "fe187b84e0897aca3505a943fb9a7911fe01c08159697dcee934a326d28f779b"
+    },
+    {
+      "path": "scripts/prepare_release.py",
+      "bytes": 4693,
+      "sha256": "d1d6082254f4fbd749fedcc94e8beb8724220201948cc0923d93814539104922"
+    },
+    {
+      "path": "scripts/smoke_installed.py",
+      "bytes": 891,
+      "sha256": "2454c1617f219cdc46da25ac4e4451420b402a9a66d49cf98a58c5dec042cbc1"
+    }
+  ]
+}

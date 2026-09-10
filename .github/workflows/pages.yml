@@ -1,0 +1,48 @@
+name: Publish approved demo
+# Deliberately manual: preparing or pushing this file does not deploy the site.
+on:
+  workflow_dispatch:
+    inputs:
+      approved:
+        description: "The exact source revision and public contents have been approved"
+        required: true
+        type: boolean
+        default: false
+permissions:
+  contents: read
+concurrency:
+  group: github-pages
+  cancel-in-progress: false
+jobs:
+  build:
+    if: inputs.approved && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - run: python -m pip install .
+      - run: python -m unittest discover -s 02_code/tests -v
+      - run: python scripts/check_site.py
+      - run: python scripts/prepare_release.py --output "$RUNNER_TEMP/city-glimpse-public"
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: ${{ runner.temp }}/city-glimpse-public/01_site_html
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Publish the reviewed site artifact
+        id: deployment
+        uses: actions/deploy-pages@v4

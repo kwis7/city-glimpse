@@ -1,0 +1,2 @@
+# Runtime dependency; pip install -e . is the preferred local installation.
+pandas>=2.0,<4

@@ -1,0 +1,120 @@
+{
+  "topics": [
+    {
+      "text_id": "b",
+      "author": "alice",
+      "full_post_text": "Great-bad cafe",
+      "dominant_topic": 7,
+      "location": "original",
+      "sentiment_score": "",
+      "topic_contribution": "9e-1"
+    },
+    {
+      "text_id": "a",
+      "author": "bob",
+      "full_post_text": "Great-bad cafe",
+      "dominant_topic": 7,
+      "location": "retained",
+      "sentiment_score": "",
+      "topic_contribution": "0.95"
+    },
+    {
+      "text_id": "c",
+      "author": "alice",
+      "full_post_text": "Friendly market!",
+      "dominant_topic": 3,
+      "location": "market",
+      "sentiment_score": "",
+      "topic_contribution": ""
+    },
+    {
+      "text_id": "d",
+      "author": "dana",
+      "full_post_text": "Neutral text",
+      "dominant_topic": 3,
+      "location": "old",
+      "sentiment_score": 0,
+      "topic_contribution": 0.5
+    }
+  ],
+  "locations": [
+    {
+      "text_id": "b",
+      "location": "new cafe"
+    },
+    {
+      "text_id": "a",
+      "location": ""
+    },
+    {
+      "text_id": "d",
+      "location": "['north', 'south']"
+    }
+  ],
+  "expectedScores": [
+    0,
+    0,
+    1,
+    0
+  ],
+  "expectedLocations": [
+    "new cafe",
+    "retained",
+    "market",
+    "['north', 'south']"
+  ],
+  "queries": [
+    {
+      "options": {
+        "topicId": null,
+        "rankBy": "sentiment",
+        "limit": 10
+      },
+      "expectedIds": [
+        "c",
+        "b",
+        "d"
+      ],
+      "expectedScope": "global_feed"
+    },
+    {
+      "options": {
+        "topicId": 7,
+        "keyword": "market",
+        "rankBy": "activity",
+        "limit": 10
+      },
+      "expectedIds": [
+        "c"
+      ],
+      "expectedScope": "global_keyword_fallback"
+    },
+    {
+      "options": {
+        "topicId": "all",
+        "keyword": "Neutral",
+        "limit": 1
+      },
+      "expectedIds": [
+        "d"
+      ],
+      "expectedScope": "keyword"
+    },
+    {
+      "options": {
+        "topicId": 7,
+        "limit": 10
+      },
+      "expectedIds": [
+        "a"
+      ],
+      "expectedScope": "topic"
+    }
+  ],
+  "expectedContributions": [
+    0.9,
+    0.95,
+    0,
+    0.5
+  ]
+}
