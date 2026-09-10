@@ -10,6 +10,10 @@ City Glimpse turns preannotated conversations into an explorable place–topic v
 
 *Interface illustration using synthetic examples.*
 
+[**Live demo ↗**](https://kwis7.github.io/city-glimpse/) · [Explore conversations](https://kwis7.github.io/city-glimpse/interface.html)
+
+[![CI](https://github.com/kwis7/city-glimpse/actions/workflows/ci.yml/badge.svg)](https://github.com/kwis7/city-glimpse/actions/workflows/ci.yml)
+
 ## Try it in a minute
 
 Download or clone the repository, then open **`01_site_html/index.html`** in your browser. No account, API key, Node installation or Python setup is needed for the demo. For a local web preview:
@@ -20,7 +24,7 @@ python -m http.server 8000 --directory 01_site_html
 
 Open [localhost:8000](http://localhost:8000). Choose **Explore sample**, switch between Iowa City and Chicago, and open **Why this result?** on a conversation. Both cities use invented examples, not live Reddit records or real recommendations.
 
-The hosted demo URL will be added after the approved deployment. Preparing this repository does not publish the site.
+The [hosted demo](https://kwis7.github.io/city-glimpse/) is available now. You can also keep everything local using the instructions above.
 
 ## What you can do
 

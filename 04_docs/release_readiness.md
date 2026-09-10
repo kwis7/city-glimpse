@@ -1,6 +1,14 @@
 # Release readiness — 0.2.0 candidate
 
-Status: local candidate verified; final publication approval pending.
+Status: published on 2026-09-09 after explicit project-owner approval.
+
+Repository: https://github.com/kwis7/city-glimpse
+
+Live demo: https://kwis7.github.io/city-glimpse/
+
+Initial release source: `5502c161f3ce40116e14fe5eb78a983a3ffbf526`.
+
+[Hosted CI](https://github.com/kwis7/city-glimpse/actions/runs/34424485392) succeeded for Python 3.10, 3.12 and 3.14. [Pages build and deployment](https://github.com/kwis7/city-glimpse/actions/runs/34424531531) succeeded. The live homepage, explorer and Chicago switch were exercised in a browser. Subsequent documentation-only updates do not change the deployed site assets.
 
 ## Implemented scope
 
@@ -27,18 +35,18 @@ Status: local candidate verified; final publication approval pending.
 | Benchmark | Installed package: 10,000 synthetic rows, five repetitions; 25.74 ms load / 2.31 ms search median | See benchmark-results.json for actual environment and imported code hash |
 | Independent review | Core and export corrections rechecked; exact temporary manifest/file-set/hash verification passed | Final frozen artifact rechecked separately |
 
-## Approval and destination proposal
+## Approval and publication destination
 
 The project owner confirmed that Lee agrees to publication. Both **@kwis7** and **@leesflores** are authors and contributors; no individual-role attribution is inferred. Apache-2.0 remains the candidate license.
 
-Proposed destination: a new clean `kwis7/city-glimpse` repository, with the existing `kwis7/your-city-in-a-glimpse` repository retained privately. Project URL metadata reflects this proposed new destination. It is not yet created or published. This approach avoids rewriting or exposing the old Git history.
+Published destination: a new clean `kwis7/city-glimpse` repository, with the existing `kwis7/your-city-in-a-glimpse` repository retained privately. Project URL metadata reflects the new destination. This approach avoids rewriting or exposing the old Git history.
 
-Approval should explicitly cover the new public repository, initial Git commit/push, and manual GitHub Pages deployment from the reviewed content. No Git stage/commit/push, repository creation, visibility change or deployment has been performed during preparation.
+The user explicitly approved the new public repository, initial Git commit/push and Pages deployment. Those actions are complete; the original repository was not modified.
 
 ## Residual boundaries
 
 - Existing Git history is unchanged and uncleared. Its notebook bodies and private originals were not opened.
 - The clean export excludes notebooks, old presentation assets, old screenshots and all Git history. It does not sanitize any old remote.
 - Selected-pattern credential scanning is not universal secret detection. Historical aggregate figures remain clearly labeled unverified for this release.
-- Hosted CI, deployment success and signed-out public access must be verified after approved publication. A workflow file alone does not prove those states.
+- Hosted CI and deployment results are linked above. Browser verification covered core sample exploration, not every possible custom dataset or browser.
 - No PyPI publication is prepared or implied.

@@ -1,7 +1,7 @@
 {
   "schema": "city-glimpse-release-manifest/v1",
   "history_included": false,
-  "publication_authorized": false,
+  "publication_authorized": true,
   "scope": "Explicit current-file allowlist; no legacy screenshots, notebooks, raw corpus, or Git history",
   "files": [
     {
@@ -211,8 +211,8 @@
     },
     {
       "path": "04_docs/release_readiness.md",
-      "bytes": 4076,
-      "sha256": "7d51ad54b7cc189941ac4cd3972013a7815c2f01efba2099c9e95376b9ca1200"
+      "bytes": 4485,
+      "sha256": "c7c87c2e0efd19ee8fa2b49961034554a810f9b5593bbe2a77bd02c80c072f78"
     },
     {
       "path": "04_docs/user_manual.md",
@@ -241,8 +241,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 4354,
-      "sha256": "4a8497ff4ce56143f3c53250a02e224e5dceca3cbfe723c3a0216ecc675f87ae"
+      "bytes": 4663,
+      "sha256": "06df989e7be511dea4f625ddf4b50510d455f5ac346647fdff30fc54ca5b18de"
     },
     {
       "path": "pyproject.toml",
@@ -269,5 +269,7 @@
       "bytes": 891,
       "sha256": "2454c1617f219cdc46da25ac4e4451420b402a9a66d49cf98a58c5dec042cbc1"
     }
-  ]
+  ],
+  "approved_source_manifest_sha256": "f172e4aec575548a3d4fc9c883c73519f18a38a285bd0c3ca507fac97dfd65af",
+  "publication_note": "User approved public repository and Pages deployment; README/readiness updated with verified live URLs."
 }
