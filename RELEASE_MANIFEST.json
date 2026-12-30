@@ -206,13 +206,13 @@
     },
     {
       "path": "04_docs/pre_upload_notes.md",
-      "bytes": 628,
-      "sha256": "3602e2817849652b647dbb7e47bdf062a234c244a4d574f7e92b8d48ccf71431"
+      "bytes": 687,
+      "sha256": "0e47afec77f71f9efbe170764af7e58620f1ab393f1c5618903f5aa124cfb55d"
     },
     {
       "path": "04_docs/release_readiness.md",
-      "bytes": 4485,
-      "sha256": "c7c87c2e0efd19ee8fa2b49961034554a810f9b5593bbe2a77bd02c80c072f78"
+      "bytes": 4533,
+      "sha256": "b1fbebe26b9b2229b45bc489c989bd5c551fbdd61a244d17a49c51325d97e2ba"
     },
     {
       "path": "04_docs/user_manual.md",
@@ -226,13 +226,13 @@
     },
     {
       "path": "DATA_CARD.md",
-      "bytes": 1878,
-      "sha256": "cfb4299d21998c5e2f0405ccba147ca85f425fbe6ec1785749ab501685830834"
+      "bytes": 1903,
+      "sha256": "dc079961969e55ab73a875e5db2ce671a8b6376c6f16deb82b253d9c73f92ec4"
     },
     {
       "path": "LICENSE",
-      "bytes": 11358,
-      "sha256": "c95bae1d1ce0235ecccd3560b772ec1efb97f348a79f0fbe0a634f0c2ccefe2c"
+      "bytes": 5182,
+      "sha256": "d72759a0e772f4fb0fada5345f6095be42c68b36a42262b3394a2e0acc3f3497"
     },
     {
       "path": "METHODS.md",
@@ -241,13 +241,13 @@
     },
     {
       "path": "README.md",
-      "bytes": 4663,
-      "sha256": "06df989e7be511dea4f625ddf4b50510d455f5ac346647fdff30fc54ca5b18de"
+      "bytes": 4838,
+      "sha256": "53f25c9ada23e2bbc8883ccadb4999e2c0f7cd4bdddb05d9b0e759264024f984"
     },
     {
       "path": "pyproject.toml",
-      "bytes": 828,
-      "sha256": "f6bd9d1ba28a716d133728edb34388667f772ef46d1114f9948675f483e43803"
+      "bytes": 838,
+      "sha256": "3df8076116a2fb3e1104ecc53cc6eec5f174877f7518a6ad7940d6325b614e41"
     },
     {
       "path": "requirements.txt",

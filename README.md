@@ -91,4 +91,4 @@ CI defines Python 3.10, 3.12 and 3.14 jobs with Node 22, plus an installed-wheel
 
 ## License
 
-Code and documentation are offered under [Apache-2.0](LICENSE). Authors and contributors: **@kwis7 and @leesflores**. The public candidate excludes the original source corpus, coursework notebooks and legacy presentation images; see the data card for the exact boundary.
+Original code and documentation in this revision use [MITNC-1.0 (No Claude)](LICENSE). Earlier [Apache-2.0 releases](https://github.com/kwis7/city-glimpse/blob/b4bc137f76121243b42affe123ce7ac8d2761001/LICENSE) retain their original terms. Authors and contributors: **@kwis7 and @leesflores**. The public candidate excludes the original source corpus, coursework notebooks and legacy presentation images; see the data card for the exact boundary.

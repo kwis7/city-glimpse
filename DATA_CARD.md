@@ -14,7 +14,7 @@ The release export allowlist excludes Git history, original coursework notebooks
 
 ## Asset provenance
 
-New interface artwork is code-native HTML/CSS/SVG created for this release. Any new `demo-preview.png` is a capture of the synthetic-data interface. Apache-2.0 code/documentation authors: @kwis7 and @leesflores. No external photography or original presentation figure is required by the prepared public demo.
+New interface artwork is code-native HTML/CSS/SVG created for this release. Any new `demo-preview.png` is a capture of the synthetic-data interface. The original code and documentation by @kwis7 and @leesflores use [MITNC-1.0](LICENSE). No external photography or original presentation figure is required by the prepared public demo.
 
 ## Reusing the schema
 

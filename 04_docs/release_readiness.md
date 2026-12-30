@@ -37,7 +37,7 @@ Initial release source: `5502c161f3ce40116e14fe5eb78a983a3ffbf526`.
 
 ## Approval and publication destination
 
-The project owner confirmed that Lee agrees to publication. Both **@kwis7** and **@leesflores** are authors and contributors; no individual-role attribution is inferred. Apache-2.0 remains the candidate license.
+The project owner confirmed that Lee agrees to publication. Both **@kwis7** and **@leesflores** are authors and contributors; no individual-role attribution is inferred. The original candidate used Apache-2.0. The current version uses [MITNC-1.0](../LICENSE).
 
 Published destination: a new clean `kwis7/city-glimpse` repository, with the existing `kwis7/your-city-in-a-glimpse` repository retained privately. Project URL metadata reflects the new destination. This approach avoids rewriting or exposing the old Git history.
 
